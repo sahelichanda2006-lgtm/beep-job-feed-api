@@ -1,4 +1,3 @@
-
 # Implementation Notes
 - Fixed case-insensitive city aliases and normalization.
 - Fixed minimum experience parsing using the lowest year value.
@@ -8,4 +7,4 @@
 - Sorted results by posting date, newest first.
 - Added Flask GET /jobs endpoint returning JSON.
 - Tests: all 3 original tests passed.
-- Discarded: no implementation discarded; frontend track not selected.
+- Discarded: frontend track not selected.
