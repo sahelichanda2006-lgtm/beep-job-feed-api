@@ -1,13 +1,11 @@
 
 # Implementation Notes
-
-- Fixed case-insensitive city normalization and city aliases.
-- Fixed minimum experience-year parsing.
-- Added duplicate removal using company, title, and normalized city.
-- Removed tracking parameters from job URLs.
-- Added job search by city and role keyword.
-- Added fresher-only filtering by default.
-- Sorted search results by posting date, newest first.
+- Fixed case-insensitive city aliases and normalization.
+- Fixed minimum experience parsing using the lowest year value.
+- Removed duplicates using case-insensitive company, title and city.
+- Cleaned tracking parameters from job URLs.
+- Added city and role search with fresher-only filtering by default.
+- Sorted results by posting date, newest first.
 - Added Flask GET /jobs endpoint returning JSON.
-- Tests: all 3 original tests passed using pytest.
-- Incomplete items: none known.
+- Tests: all 3 original tests passed.
+- Discarded: no implementation discarded; frontend track not selected.
